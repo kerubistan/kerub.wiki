@@ -4,10 +4,10 @@ Kerub is a prototype project for IaaS platform projects.
 
 ## Concepts
 
-* [No Host Agent](Concepts: NoHostAgent)
-* [No Poll](ConceptsEventDriven)
-* [No SQL](ConceptsDocumentStore)
-* [No Manual Operations](ConceptsUserExpectations)
-* [No Big Hardware](ConceptsMinimalHardware)
-* [No Host-Cluster](ConceptsNoHostCluster)
-* [No Complexity](ConceptsMonolithic)
+* [No Host Agent](NoHostAgentConcept)
+* [No Poll](EventDrivenConcept)
+* [No SQL](DocumentStoreConcept)
+* [No Manual Operations](UserExpectationsConcept)
+* [No Big Hardware](MinimalHardwareConcept)
+* [No Host-Cluster](NoHostClusterConcept)
+* [No Complexity](MonolithicConcept)
