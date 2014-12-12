@@ -10,5 +10,5 @@
 ## [Implementation details](Implementation)
 * [Datastore](DatastoreImplementation)
 * [Project Structure](ProjectStructure)
-* [Websocket]
+* [Websocket](WebsocketImplementation)
 * [Tests](TestsImplementation)
