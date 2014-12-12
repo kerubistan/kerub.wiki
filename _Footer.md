@@ -1,0 +1,1 @@
+[Concepts]: [No Host Agent](NoHostAgentConcept), [No Poll](EventDrivenConcept), [No SQL](DocumentStoreConcept), [No Manual Operations](UserExpectationsConcept), [No Big Hardware](MinimalHardwareConcept), [No Host-Cluster](NoHostClusterConcept), [No Complexity](MonolithicConcept)
