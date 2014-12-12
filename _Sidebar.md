@@ -6,3 +6,9 @@
 * [No Big Hardware](MinimalHardwareConcept)
 * [No Host-Cluster](NoHostClusterConcept)
 * [No Complexity](MonolithicConcept)
+
+## [Implementation details](Implementation)
+* [Datastore](DatastoreImplementation)
+* [Project Structure](ProjectStructure)
+* [Websocket]
+* [Tests](TestsImplementation)
