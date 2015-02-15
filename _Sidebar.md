@@ -12,3 +12,4 @@
 * [Project Structure](ProjectStructure)
 * [Websocket](WebsocketImplementation)
 * [Tests](TestsImplementation)
+* [Security](Authentication and Authorization)
