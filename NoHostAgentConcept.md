@@ -12,4 +12,4 @@ There are some minor positive effects:
 
 Challenges with the approach:
 
-1. All OS-specific code needs to be hosted by the controller
+1. All OS-specific code needs to be hosted by the controller (see [linux tools](LinuxTools))
