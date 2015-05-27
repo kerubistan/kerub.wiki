@@ -4,7 +4,9 @@ These linux commands/packages can be useful to help manage the hosts without hav
 
 | package | base package | distros |
 |---------|--------------|---------|
-| dmidecode | no | fedora, ubuntus, centos, others |
-| bridge-utils | no | fedora, ubuntus, centos, others |
-| vmstat | yes | possibly all |
-
+| dmidecode | no | all |
+| bridge-utils | no | all |
+| vmstat | yes | all |
+| libvirt | no | all |
+| lspci | yes | all |
+| hdparm | yes | all |
