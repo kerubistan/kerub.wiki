@@ -16,6 +16,7 @@ These linux commands/packages can be useful to help manage the hosts without hav
 | apt | yes | debian, ubuntu | package handler frontend |
 | dpkg | yes | debian, ubuntu | list installed packages |
 | taskset | yes | all | set affinity of management processes |
+| iptables | yes | all | fencing lost hosts |
 
 ## Distro Detection
 
