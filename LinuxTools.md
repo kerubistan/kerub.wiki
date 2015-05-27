@@ -18,5 +18,5 @@ These linux commands/packages can be useful to help manage the hosts without hav
 
 ## Distro Detection
 
-*TODO*
+See package [com.github.K0zka.kerub.host.distros](https://github.com/K0zka/kerub/tree/master/src/main/kotlin/com/github/K0zka/kerub/host/distros)
 
