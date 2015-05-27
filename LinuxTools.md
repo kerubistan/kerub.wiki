@@ -2,11 +2,16 @@
 
 These linux commands/packages can be useful to help manage the hosts without having to develop and deploy additional software packages.
 
-| package | base package | distros |
-|---------|--------------|---------|
-| dmidecode | no | all |
-| bridge-utils | no | all |
-| vmstat | yes | all |
-| libvirt | no | all |
-| lspci | yes | all |
-| hdparm | yes | all |
+| package | base package | distros | use |
+|---------|--------------|---------|-----|
+| dmidecode | no | all | Get hardware info |
+| bridge-utils | no | all | Setup virtualization bridge |
+| vmstat | yes | all | get usage statistics |
+| lspci | yes | all | Get hardware info - PCI cards |
+| libvirt | no | all | manage VMs |
+| hdparm | yes | all | get hardware info - local storage |
+| yum | yes | fedora < 22, centos, rhel | package handler frontend | 
+| dnf | yes | fedora >= 22 | package handler frontend from fedora 22 on | 
+| rpm | yes | fedora, centos, rhel | list installed packages | 
+| apt | yes | debian, ubuntu | package handler frontend |
+| dpkg | yes | debian, ubuntu | list installed packages |
