@@ -1,4 +1,4 @@
-# Linux tools to manage hosts
+## Linux tools to manage hosts
 
 These linux commands/packages can be useful to help manage the hosts without having to develop and deploy additional software packages.
 
@@ -15,3 +15,8 @@ These linux commands/packages can be useful to help manage the hosts without hav
 | rpm | yes | fedora, centos, rhel | list installed packages | 
 | apt | yes | debian, ubuntu | package handler frontend |
 | dpkg | yes | debian, ubuntu | list installed packages |
+
+## Distro Detection
+
+*TODO*
+
