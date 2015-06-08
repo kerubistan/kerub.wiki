@@ -15,3 +15,4 @@
 * [Websocket](WebsocketImplementation)
 * [Tests](TestsImplementation)
 * [Security](SecurityImplementation)
+* [Scheduler](SchedulerImplementation)
