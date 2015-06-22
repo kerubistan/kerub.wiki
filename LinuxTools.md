@@ -4,10 +4,10 @@ These linux commands/packages can be useful to help manage the hosts without hav
 
 | package | base package | distros | use |
 |---------|--------------|---------|-----|
-| dmidecode | no | all | :information_source: Get hardware info |
+| dmidecode | no | all except raspbian | :information_source: Get hardware info |
 | bridge-utils | no | all | :wrench: Setup virtualization bridge |
 | vmstat | yes | all | :signal_strength: get usage statistics |
-| lspci | yes | all | :information_source: Get hardware info - PCI cards |
+| lspci | yes | all except raspbian  | :information_source: Get hardware info - PCI cards |
 | libvirt | no | all | :wrench: manage VMs |
 | hdparm | yes | all | :information_source: get hardware info - local storage |
 | yum | yes | fedora < 22, centos, rhel | :wrench: package handler frontend | 
