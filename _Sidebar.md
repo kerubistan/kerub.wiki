@@ -10,6 +10,7 @@
 * [No Complexity](MonolithicConcept)
 
 ## [Implementation details](Implementation)
+* [User Interface|UserInterface]
 * [Datastore](DatastoreImplementation)
 * [Project Structure](ProjectStructure)
 * [Websocket](WebsocketImplementation)
