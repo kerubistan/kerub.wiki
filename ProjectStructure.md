@@ -31,3 +31,5 @@ The list of sub-packages:
 ### Unit Tests
 
 ### Integration Tests
+
+The integration tests are mostly built around cucumber.
