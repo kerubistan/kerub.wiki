@@ -28,3 +28,8 @@
 ### Packaging
 * ubuntu packages
 * public package repositories
+
+## Milestone 3 - version 0.3
+
+### Quality
+* automated end-to-end testing with OS packages
