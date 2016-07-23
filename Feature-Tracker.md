@@ -12,3 +12,16 @@
 | feature | status | since/planned version |
 |---------|--------|-----------------------|
 | LVM     | implemented (Linux only) | 0.1 |
+
+## OS/Distribution integration
+
+| OS | status | since/planned version |
+|----|--------|-----------------------|
+| Fedora 20-23 | implemented | 0.1 |
+| OpenSuse 13 | implemented  | 0.1 |
+| Ubuntu 14   | implemented  | 0.1 |
+| Ubuntu 16   | implemented  | 0.1 |
+| Centos 7    | implemented  | 0.1 |
+| FreeBSD 10  | [TODO #57](https://github.com/kerubistan/kerub/issues/57) | 0.2 |
+| FreeBSD 11  | [TODO #57](https://github.com/kerubistan/kerub/issues/57) | 0.2 |
+| OpenBSD 5.9 | (TODO #166)(https://github.com/kerubistan/kerub/issues/166) | 0.2 |
