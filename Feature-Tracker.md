@@ -12,6 +12,9 @@
 | feature | status | since/planned version |
 |---------|--------|-----------------------|
 | LVM     | implemented (Linux only) | 0.1 |
+| GVinum  | in prg | 0.2                   |
+| ZFS     | TODO   | TBD                   |
+| FS      | implemented | 0.1              |
 
 ## OS/Distribution integration
 
