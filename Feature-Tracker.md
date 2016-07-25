@@ -14,7 +14,9 @@
 | LVM     | implemented (Linux only) | 0.1 |
 | GVinum  | in prg | 0.2                   |
 | ZFS     | TODO   | TBD                   |
+| Ceph    | [TODO #161](https://github.com/kerubistan/kerub/issues/161)   | TBD                   |
 | FS      | implemented | 0.1              |
+| Gluster | TODO   | TBD                   |
 
 ## OS/Distribution integration
 
