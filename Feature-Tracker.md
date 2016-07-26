@@ -27,8 +27,7 @@
 | Ubuntu 14   | implemented  | 0.1 |
 | Ubuntu 16   | implemented  | 0.1 |
 | Centos 7    | implemented  | 0.1 |
-| FreeBSD 10  | [TODO #57](https://github.com/kerubistan/kerub/issues/57) | 0.2 |
-| FreeBSD 11  | [TODO #57](https://github.com/kerubistan/kerub/issues/57) | 0.2 |
+| FreeBSD 10-11  | [TODO #57](https://github.com/kerubistan/kerub/issues/57) | 0.2 |
 | OpenBSD 5.9 | [TODO #166](https://github.com/kerubistan/kerub/issues/166) | 0.2 |
 | Cygwin / Windows | [TODO #94](https://github.com/kerubistan/kerub/issues/94) | TBD |
 
