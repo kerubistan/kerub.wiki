@@ -12,7 +12,7 @@
 | feature | status | since/planned version |
 |---------|--------|-----------------------|
 | LVM     | implemented (Linux only) | 0.1 |
-| GVinum  | in prg | 0.2                   |
+| GVinum  | [TODO #167](https://github.com/kerubistan/kerub/issues/167) | 0.2                   |
 | ZFS     | TODO   | TBD                   |
 | Ceph    | [TODO #161](https://github.com/kerubistan/kerub/issues/161)   | TBD                   |
 | FS      | implemented | 0.1              |
