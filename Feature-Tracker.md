@@ -31,3 +31,9 @@
 | OpenBSD 5.9 | [TODO #166](https://github.com/kerubistan/kerub/issues/166) | 0.2 |
 | Cygwin / Windows | [TODO #94](https://github.com/kerubistan/kerub/issues/94) | TBD |
 | Gentoo      | [TODO #20](https://github.com/kerubistan/kerub/issues/20) | TBD |
+
+## Security
+
+| Feature | Status | since/planned version |
+| Authentication | implemented | 0.1 |
+| Authorization | [TODO #7](https://github.com/kerubistan/kerub/issues/7) | 0.2 |
