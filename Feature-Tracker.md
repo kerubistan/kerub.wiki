@@ -35,5 +35,6 @@
 ## Security
 
 | Feature | Status | since/planned version |
+|---------|--------|-----------------------|
 | Authentication | implemented | 0.1 |
 | Authorization | [TODO #7](https://github.com/kerubistan/kerub/issues/7) | 0.2 |
