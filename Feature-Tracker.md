@@ -7,6 +7,13 @@
 | XEN        | [TODO #96](https://github.com/kerubistan/kerub/issues/96) | TBD |
 | bhyve      | [TODO #162](https://github.com/kerubistan/kerub/issues/162) | TBD |
 
+## Power-management
+
+| type | status | since/planned version |
+|------|--------|-----------------------|
+| wake on lan | TODO | TBD              |
+| IPMI | TODO   | TBD                   |
+
 ## Storage
 
 | feature | status | since/planned version |
