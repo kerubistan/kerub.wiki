@@ -38,6 +38,7 @@
 | OpenBSD 5.9 | [TODO #166](https://github.com/kerubistan/kerub/issues/166) | 0.2 |
 | Cygwin / Windows | [TODO #94](https://github.com/kerubistan/kerub/issues/94) | TBD |
 | Gentoo      | [TODO #20](https://github.com/kerubistan/kerub/issues/20) | TBD |
+| OpenIndiana      | [TODO #180](https://github.com/kerubistan/kerub/issues/180) | 0.3 |
 
 ## Security
 
