@@ -36,6 +36,7 @@
 | Centos 7    | implemented  | 0.1 |
 | FreeBSD 10-11  | [TODO #57](https://github.com/kerubistan/kerub/issues/57) | 0.2 |
 | OpenBSD 5.9 | [TODO #166](https://github.com/kerubistan/kerub/issues/166) | 0.2 |
+| Debian  | [TODO #198](https://github.com/kerubistan/kerub/issues/198) | 0.2 |
 | Cygwin / Windows | [TODO #94](https://github.com/kerubistan/kerub/issues/94) | TBD |
 | Gentoo      | [TODO #20](https://github.com/kerubistan/kerub/issues/20) | TBD |
 | OpenIndiana      | [TODO #180](https://github.com/kerubistan/kerub/issues/180) | 0.3 |
