@@ -25,7 +25,7 @@
 | FS      | implemented | 0.1              |
 | Gluster | TODO   | TBD                   |
 
-## OS/Distribution integration
+## Host OS/Distribution integration
 
 | OS | status | since/planned version |
 |----|--------|-----------------------|
