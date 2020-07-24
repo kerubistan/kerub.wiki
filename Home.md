@@ -5,5 +5,7 @@
 > Kerub is a prototype for IaaS platform projects.
 
 * [Concepts](Concepts)
+* [Howtos](Howtos)
 * [Implementation details](Implementation)
 * [Milestones](Milestones)
+
